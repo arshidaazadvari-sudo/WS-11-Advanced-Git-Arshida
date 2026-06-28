@@ -21,6 +21,6 @@ public class CalculatorTest {
     @Test
     void testMultiply() {
         Calculator calc = new BasicCalculator();
-        assertEquals(6, calc.multiply(2, 3));
+        assertEquals(6, calc.product(2, 3));
     }
 }
