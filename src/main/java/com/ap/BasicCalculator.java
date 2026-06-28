@@ -12,7 +12,7 @@ public class BasicCalculator implements Calculator {
     }
 
     @Override
-    public int multiply(int a, int b) {
+    public int product(int a, int b) {
         return a * b;
     }
 }
